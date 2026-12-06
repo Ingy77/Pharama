@@ -1,0 +1,2298 @@
+
+{
+  "pharma_database": [
+    {
+      "disease": "Hypertension",
+      "category": "Cardiovascular",
+      "symptoms": ["Usually none", "Headache", "Dizziness", "Vision changes"],
+      "causes": ["Primary hypertension", "Kidney disease", "Hormonal disorders", "Certain medications"],
+      "risk_factors": ["Age", "Obesity", "High-sodium diet", "Smoking", "Family history", "Physical inactivity"],
+      "diagnosis": ["Repeated blood pressure measurements", "Blood tests", "Urinalysis", "ECG when indicated"],
+      "treatments": ["Lifestyle changes", "Weight management", "Reduced sodium intake", "Regular physical activity"],
+      "medications": ["ACE inhibitors", "ARBs", "Calcium channel blockers", "Diuretics"],
+      "warnings": ["Often has no symptoms", "Untreated hypertension can cause stroke, heart disease and kidney disease", "Medication should be selected by a healthcare professional"]
+    },
+    {
+      "disease": "Heart Attack",
+      "category": "Cardiovascular",
+      "symptoms": ["Chest pain or pressure", "Shortness of breath", "Sweating", "Nausea", "Pain in arm, jaw or back"],
+      "causes": ["Blocked coronary artery", "Atherosclerotic plaque rupture", "Blood clot"],
+      "risk_factors": ["Smoking", "Diabetes", "Hypertension", "High cholesterol", "Obesity", "Family history"],
+      "diagnosis": ["ECG", "Cardiac troponin blood tests", "Coronary imaging"],
+      "treatments": ["Emergency medical care", "Restoration of blood flow", "Cardiac rehabilitation", "Risk-factor management"],
+      "medications": ["Antiplatelet medicines", "Statins", "Beta blockers", "ACE inhibitors when indicated"],
+      "warnings": ["Medical emergency", "Call emergency services immediately for suspected heart attack", "Do not self-treat"]
+    },
+    {
+      "disease": "Stroke",
+      "category": "Neurological",
+      "symptoms": ["Sudden weakness", "Facial drooping", "Speech difficulty", "Vision problems", "Severe dizziness"],
+      "causes": ["Blocked brain artery", "Brain hemorrhage"],
+      "risk_factors": ["Hypertension", "Atrial fibrillation", "Diabetes", "Smoking", "High cholesterol"],
+      "diagnosis": ["Neurological examination", "CT scan", "MRI", "Blood tests"],
+      "treatments": ["Emergency stroke treatment", "Reperfusion when appropriate", "Rehabilitation", "Prevention of recurrence"],
+      "medications": ["Antiplatelet medicines", "Anticoagulants for selected causes", "Statins", "Blood-pressure medicines"],
+      "warnings": ["Medical emergency", "Sudden neurological symptoms require immediate emergency care"]
+    },
+    {
+      "disease": "Diabetes",
+      "category": "Endocrine",
+      "symptoms": ["Increased thirst", "Frequent urination", "Fatigue", "Blurred vision", "Slow wound healing"],
+      "causes": ["Insulin deficiency", "Insulin resistance", "Autoimmune destruction of pancreatic cells"],
+      "risk_factors": ["Family history", "Obesity", "Physical inactivity", "Age", "Previous gestational diabetes"],
+      "diagnosis": ["Fasting blood glucose", "HbA1c", "Oral glucose tolerance test"],
+      "treatments": ["Healthy diet", "Physical activity", "Weight management", "Blood-glucose monitoring"],
+      "medications": ["Metformin", "Insulin", "GLP-1 receptor agonists", "SGLT2 inhibitors"],
+      "warnings": ["Poor control can damage eyes, kidneys, nerves and blood vessels", "Treatment must be individualized"]
+    },
+    {
+      "disease": "Asthma",
+      "category": "Respiratory",
+      "symptoms": ["Wheezing", "Cough", "Shortness of breath", "Chest tightness"],
+      "causes": ["Airway inflammation", "Allergens", "Respiratory infections", "Exercise", "Air pollutants"],
+      "risk_factors": ["Allergies", "Family history", "Smoking exposure", "Occupational exposures"],
+      "diagnosis": ["Medical history", "Spirometry", "Peak-flow testing"],
+      "treatments": ["Trigger avoidance", "Inhaled therapy", "Asthma action plan"],
+      "medications": ["Inhaled corticosteroids", "Bronchodilators", "Combination inhalers"],
+      "warnings": ["Severe breathing difficulty can be life-threatening", "Rescue medication should be used according to a clinician's plan"]
+    },
+    {
+      "disease": "Influenza",
+      "category": "Respiratory/Infectious",
+      "symptoms": ["Fever", "Cough", "Sore throat", "Muscle aches", "Headache", "Fatigue"],
+      "causes": ["Influenza viruses"],
+      "risk_factors": ["Older age", "Young age", "Pregnancy", "Chronic diseases", "Immunocompromise"],
+      "diagnosis": ["Clinical assessment", "Rapid influenza testing when indicated"],
+      "treatments": ["Rest", "Fluids", "Symptom management", "Antiviral therapy for selected patients"],
+      "medications": ["Oseltamivir and other antivirals when appropriate", "Fever-reducing medicines"],
+      "warnings": ["Can cause pneumonia and other complications", "Antibiotics do not treat influenza viruses"]
+    },
+    {
+      "disease": "Chronic Obstructive Pulmonary Disease",
+      "category": "Respiratory",
+      "symptoms": ["Chronic cough", "Sputum production", "Breathlessness", "Fatigue"],
+      "causes": ["Smoking", "Long-term exposure to air pollutants", "Occupational exposure", "Rare genetic causes"],
+      "risk_factors": ["Smoking", "Air pollution", "Occupational dust or chemicals", "Age"],
+      "diagnosis": ["Spirometry", "Clinical history", "Chest imaging when indicated"],
+      "treatments": ["Smoking cessation", "Inhaled therapy", "Pulmonary rehabilitation", "Vaccination"],
+      "medications": ["Bronchodilators", "Inhaled corticosteroids for selected patients"],
+      "warnings": ["Symptoms can suddenly worsen", "Severe exacerbations may require hospitalization"]
+    },
+    {
+      "disease": "Pneumonia",
+      "category": "Respiratory/Infectious",
+      "symptoms": ["Cough", "Fever", "Shortness of breath", "Chest pain", "Fatigue"],
+      "causes": ["Bacteria", "Viruses", "Fungi", "Aspiration"],
+      "risk_factors": ["Older age", "Young age", "Chronic disease", "Smoking", "Immunosuppression"],
+      "diagnosis": ["Clinical examination", "Chest X-ray", "Blood tests", "Microbiological tests when needed"],
+      "treatments": ["Supportive care", "Antibiotics for bacterial pneumonia", "Oxygen when required"],
+      "medications": ["Antibiotics when bacterial", "Antipyretics", "Other therapy according to cause"],
+      "warnings": ["Severe pneumonia can cause respiratory failure and sepsis"]
+    },
+    {
+      "disease": "Tuberculosis",
+      "category": "Respiratory/Infectious",
+      "symptoms": ["Persistent cough", "Fever", "Night sweats", "Weight loss", "Fatigue"],
+      "causes": ["Mycobacterium tuberculosis"],
+      "risk_factors": ["Close exposure", "Crowded living conditions", "Immunosuppression", "Malnutrition"],
+      "diagnosis": ["Molecular tests", "Sputum testing", "Chest imaging"],
+      "treatments": ["Combination anti-tuberculosis therapy", "Adherence monitoring"],
+      "medications": ["Rifampicin", "Isoniazid", "Pyrazinamide", "Ethambutol"],
+      "warnings": ["Requires medical supervision", "Incomplete treatment can cause drug resistance", "Infectious pulmonary TB can spread to others"]
+    },
+    {
+      "disease": "Lung Cancer",
+      "category": "Cancer/Respiratory",
+      "symptoms": ["Persistent cough", "Chest pain", "Coughing blood", "Weight loss", "Shortness of breath"],
+      "causes": ["Genetic mutations", "Tobacco smoke", "Environmental exposures"],
+      "risk_factors": ["Smoking", "Secondhand smoke", "Radon", "Occupational exposures", "Family history"],
+      "diagnosis": ["Chest imaging", "CT scan", "Biopsy", "Molecular testing"],
+      "treatments": ["Surgery", "Radiotherapy", "Chemotherapy", "Targeted therapy", "Immunotherapy"],
+      "medications": ["Chemotherapy agents", "Targeted therapies", "Immune checkpoint inhibitors"],
+      "warnings": ["Treatment depends strongly on cancer type and stage", "Specialist oncology care is required"]
+    },
+    {
+      "disease": "Acne",
+      "category": "Dermatology",
+      "symptoms": ["Blackheads", "Whiteheads", "Papules", "Pustules", "Nodules"],
+      "causes": ["Blocked follicles", "Excess sebum", "Inflammation", "Hormonal changes"],
+      "risk_factors": ["Adolescence", "Hormonal changes", "Family history", "Certain medications"],
+      "diagnosis": ["Clinical skin examination"],
+      "treatments": ["Gentle skin care", "Topical treatment", "Prescription treatment for severe cases"],
+      "medications": ["Benzoyl peroxide", "Topical retinoids", "Topical antibiotics", "Oral antibiotics", "Isotretinoin for selected severe cases"],
+      "warnings": ["Some medicines have significant pregnancy-related risks", "Severe acne may cause permanent scarring"]
+    },
+    {
+      "disease": "Eczema",
+      "category": "Dermatology",
+      "symptoms": ["Itchy skin", "Dry skin", "Redness", "Inflammation", "Rash"],
+      "causes": ["Skin-barrier dysfunction", "Immune responses", "Environmental triggers"],
+      "risk_factors": ["Family history", "Allergies", "Dry climate", "Irritants"],
+      "diagnosis": ["Clinical examination"],
+      "treatments": ["Moisturizers", "Trigger avoidance", "Topical anti-inflammatory therapy"],
+      "medications": ["Topical corticosteroids", "Topical calcineurin inhibitors", "Other prescribed therapies"],
+      "warnings": ["Avoid prolonged unsupervised steroid use", "Seek care for signs of skin infection"]
+    },
+    {
+      "disease": "Psoriasis",
+      "category": "Dermatology/Autoimmune",
+      "symptoms": ["Thick scaly plaques", "Itching", "Redness", "Joint pain in some patients"],
+      "causes": ["Immune-system dysfunction", "Genetic susceptibility"],
+      "risk_factors": ["Family history", "Stress", "Smoking", "Obesity", "Certain infections"],
+      "diagnosis": ["Clinical examination", "Skin biopsy when uncertain"],
+      "treatments": ["Topical therapy", "Phototherapy", "Systemic therapy"],
+      "medications": ["Topical corticosteroids", "Vitamin D analogues", "Biologics", "Other systemic immunomodulators"],
+      "warnings": ["Some treatments suppress the immune system", "Psoriatic arthritis may require specialist care"]
+    },
+    {
+      "disease": "Rosacea",
+      "category": "Dermatology",
+      "symptoms": ["Facial redness", "Flushing", "Visible blood vessels", "Pimples", "Burning sensation"],
+      "causes": ["Complex inflammatory and vascular mechanisms"],
+      "risk_factors": ["Family history", "Sun exposure", "Heat", "Alcohol", "Spicy foods"],
+      "diagnosis": ["Clinical examination"],
+      "treatments": ["Trigger avoidance", "Sun protection", "Topical therapy"],
+      "medications": ["Metronidazole", "Azelaic acid", "Other clinician-prescribed treatments"],
+      "warnings": ["Eye symptoms require medical assessment"]
+    },
+    {
+      "disease": "Urticaria",
+      "category": "Dermatology/Allergic",
+      "symptoms": ["Hives", "Itching", "Raised skin welts", "Swelling"],
+      "causes": ["Allergic reactions", "Infections", "Medications", "Autoimmune mechanisms", "Unknown causes"],
+      "risk_factors": ["Allergies", "Infections", "Certain medications"],
+      "diagnosis": ["Clinical history", "Skin examination", "Selected tests for chronic cases"],
+      "treatments": ["Trigger avoidance", "Antihistamine therapy"],
+      "medications": ["Second-generation antihistamines", "Other specialist treatments for chronic cases"],
+      "warnings": ["Swelling of the tongue or throat or difficulty breathing may indicate an emergency"]
+    },
+    {
+      "disease": "Fungal Skin Infection",
+      "category": "Dermatology/Infectious",
+      "symptoms": ["Itching", "Scaling", "Red rash", "Ring-shaped lesions"],
+      "causes": ["Dermatophyte fungi", "Yeasts"],
+      "risk_factors": ["Moist environments", "Close contact", "Shared personal items", "Weakened immunity"],
+      "diagnosis": ["Clinical examination", "Skin scraping or fungal testing when needed"],
+      "treatments": ["Keep skin dry", "Topical antifungal therapy", "Oral therapy for selected infections"],
+      "medications": ["Clotrimazole", "Terbinafine", "Other antifungals"],
+      "warnings": ["Some infections require prescription oral therapy", "Do not assume every rash is fungal"]
+    },
+    {
+      "disease": "Vitiligo",
+      "category": "Autoimmune/Dermatology",
+      "symptoms": ["Loss of skin pigment", "White patches", "Possible hair depigmentation"],
+      "causes": ["Autoimmune destruction or dysfunction of melanocytes"],
+      "risk_factors": ["Family history", "Other autoimmune diseases"],
+      "diagnosis": ["Skin examination", "Wood's lamp examination", "Selected blood tests"],
+      "treatments": ["Topical therapy", "Phototherapy", "Specialist treatments"],
+      "medications": ["Topical corticosteroids", "Topical calcineurin inhibitors", "Other approved therapies"],
+      "warnings": ["Depigmented skin is more vulnerable to sunburn", "Treatment response varies"]
+    },
+    {
+      "disease": "Scabies",
+      "category": "Dermatology/Infectious",
+      "symptoms": ["Severe itching", "Rash", "Small burrows", "Night-time itching"],
+      "causes": ["Sarcoptes scabiei mite"],
+      "risk_factors": ["Close physical contact", "Crowded living conditions"],
+      "diagnosis": ["Clinical examination", "Microscopic identification when needed"],
+      "treatments": ["Prescription antiparasitic treatment", "Treatment of close contacts when appropriate", "Environmental cleaning"],
+      "medications": ["Permethrin", "Ivermectin in selected cases"],
+      "warnings": ["Highly contagious", "Treatment instructions must be followed carefully"]
+    },
+    {
+      "disease": "Conjunctivitis",
+      "category": "Eye/Infectious",
+      "symptoms": ["Red eye", "Discharge", "Itching", "Watery eyes"],
+      "causes": ["Viruses", "Bacteria", "Allergies", "Irritants"],
+      "risk_factors": ["Exposure to infected people", "Allergies", "Contact-lens use"],
+      "diagnosis": ["Eye examination"],
+      "treatments": ["Supportive care", "Allergy treatment", "Antibiotics only when bacterial and indicated"],
+      "medications": ["Artificial tears", "Antihistamine eye drops", "Antibiotic eye drops when prescribed"],
+      "warnings": ["Eye pain, vision loss or severe light sensitivity requires urgent assessment"]
+    },
+    {
+      "disease": "Cataracts",
+      "category": "Eye",
+      "symptoms": ["Blurred vision", "Glare", "Poor night vision", "Faded colors"],
+      "causes": ["Age-related lens changes", "Diabetes", "Eye injury", "Steroid exposure"],
+      "risk_factors": ["Age", "Diabetes", "Smoking", "UV exposure"],
+      "diagnosis": ["Comprehensive eye examination"],
+      "treatments": ["Updated glasses initially", "Cataract surgery when vision is significantly affected"],
+      "medications": ["No medication reliably reverses established cataracts"],
+      "warnings": ["Sudden vision loss is not typical of cataracts and needs urgent evaluation"]
+    },
+    {
+      "disease": "Glaucoma",
+      "category": "Eye",
+      "symptoms": ["Often none early", "Peripheral vision loss", "Eye pain in acute forms", "Halos around lights"],
+      "causes": ["Optic nerve damage", "Abnormal intraocular pressure in many cases"],
+      "risk_factors": ["Age", "Family history", "High eye pressure", "Certain medical conditions"],
+      "diagnosis": ["Eye-pressure measurement", "Optic nerve examination", "Visual-field testing"],
+      "treatments": ["Pressure-lowering eye drops", "Laser treatment", "Surgery when necessary"],
+      "medications": ["Prostaglandin analogues", "Beta blockers", "Other glaucoma medicines"],
+      "warnings": ["Vision loss may be permanent", "Sudden severe eye pain and vision changes require urgent care"]
+    },
+    {
+      "disease": "Dry Eye Disease",
+      "category": "Eye",
+      "symptoms": ["Burning", "Gritty sensation", "Redness", "Watery eyes", "Blurred vision"],
+      "causes": ["Insufficient tears", "Excessive tear evaporation", "Eyelid problems"],
+      "risk_factors": ["Age", "Screen use", "Contact lenses", "Dry environments", "Certain medications"],
+      "diagnosis": ["Eye examination", "Tear-film testing"],
+      "treatments": ["Artificial tears", "Environmental modifications", "Treatment of underlying causes"],
+      "medications": ["Lubricating eye drops", "Prescription anti-inflammatory eye drops when indicated"],
+      "warnings": ["Persistent symptoms or vision changes require an eye examination"]
+    },
+    {
+      "disease": "Malaria",
+      "category": "Vector-Borne/Infectious",
+      "symptoms": ["Fever", "Chills", "Sweating", "Headache", "Muscle aches", "Fatigue"],
+      "causes": ["Plasmodium parasites transmitted by infected mosquitoes"],
+      "risk_factors": ["Living in or traveling to endemic areas", "Lack of mosquito protection"],
+      "diagnosis": ["Blood smear", "Rapid diagnostic testing", "Molecular tests when available"],
+      "treatments": ["Antimalarial therapy based on species, severity and resistance pattern"],
+      "medications": ["Artemisinin-based combinations", "Other antimalarials depending on circumstances"],
+      "warnings": ["Severe malaria can be fatal", "Fever after travel to an endemic area requires prompt medical evaluation"]
+    },
+    {
+      "disease": "Dengue",
+      "category": "Vector-Borne/Infectious",
+      "symptoms": ["High fever", "Severe headache", "Muscle and joint pain", "Rash", "Nausea"],
+      "causes": ["Dengue virus transmitted by Aedes mosquitoes"],
+      "risk_factors": ["Residence or travel in endemic regions", "Mosquito exposure"],
+      "diagnosis": ["Clinical assessment", "Antigen or molecular tests", "Antibody testing"],
+      "treatments": ["Fluids", "Rest", "Careful monitoring"],
+      "medications": ["Acetaminophen/paracetamol for fever when appropriate"],
+      "warnings": ["Bleeding, severe abdominal pain, persistent vomiting or extreme weakness require urgent care", "Avoid aspirin and NSAIDs until dengue is excluded"]
+    },
+    {
+      "disease": "Zika Virus Disease",
+      "category": "Vector-Borne/Infectious",
+      "symptoms": ["Mild fever", "Rash", "Joint pain", "Red eyes", "Headache"],
+      "causes": ["Zika virus", "Primarily transmitted by Aedes mosquitoes"],
+      "risk_factors": ["Travel or residence in areas with Zika transmission", "Mosquito exposure"],
+      "diagnosis": ["Laboratory testing when indicated"],
+      "treatments": ["Rest", "Fluids", "Symptom management"],
+      "medications": ["Paracetamol/acetaminophen for fever or pain when appropriate"],
+      "warnings": ["Pregnancy requires special medical guidance because fetal complications can occur"]
+    },
+    {
+      "disease": "West Nile Virus Disease",
+      "category": "Vector-Borne/Infectious",
+      "symptoms": ["Fever", "Headache", "Body aches", "Rash", "Neurological symptoms in severe disease"],
+      "causes": ["West Nile virus transmitted mainly by mosquitoes"],
+      "risk_factors": ["Older age", "Immunosuppression", "Mosquito exposure"],
+      "diagnosis": ["Blood or cerebrospinal-fluid testing when neurological disease is suspected"],
+      "treatments": ["Supportive care"],
+      "medications": ["Symptom-based medicines"],
+      "warnings": ["Severe neurological disease requires hospitalization"]
+    },
+    {
+      "disease": "Lyme Disease",
+      "category": "Vector-Borne/Infectious",
+      "symptoms": ["Expanding skin rash", "Fever", "Fatigue", "Headache", "Joint pain"],
+      "causes": ["Borrelia bacteria transmitted by infected ticks"],
+      "risk_factors": ["Tick exposure", "Living or traveling in endemic regions"],
+      "diagnosis": ["Clinical assessment", "Two-step antibody testing when appropriate"],
+      "treatments": ["Antibiotic therapy"],
+      "medications": ["Doxycycline", "Amoxicillin", "Cefuroxime in selected cases"],
+      "warnings": ["Early treatment is generally effective", "Neurological or cardiac complications require medical care"]
+    },
+    {
+      "disease": "Chikungunya",
+      "category": "Vector-Borne/Infectious",
+      "symptoms": ["Fever", "Severe joint pain", "Rash", "Headache", "Muscle pain"],
+      "causes": ["Chikungunya virus transmitted by Aedes mosquitoes"],
+      "risk_factors": ["Mosquito exposure", "Residence or travel in endemic areas"],
+      "diagnosis": ["Molecular testing early", "Serology later in illness"],
+      "treatments": ["Rest", "Fluids", "Pain management"],
+      "medications": ["Paracetamol/acetaminophen initially when appropriate"],
+      "warnings": ["Persistent joint pain can occur", "NSAIDs may be avoided until dengue is excluded"]
+    },
+    {
+      "disease": "Rheumatoid Arthritis",
+      "category": "Autoimmune",
+      "symptoms": ["Joint pain", "Joint swelling", "Morning stiffness", "Fatigue"],
+      "causes": ["Autoimmune inflammation of joints"],
+      "risk_factors": ["Family history", "Smoking", "Sex-related risk factors", "Age"],
+      "diagnosis": ["Physical examination", "Rheumatoid factor", "Anti-CCP antibodies", "Inflammatory markers", "Imaging"],
+      "treatments": ["Disease-modifying therapy", "Physical therapy", "Joint protection"],
+      "medications": ["Methotrexate", "Other DMARDs", "Biologic agents", "NSAIDs for symptom relief"],
+      "warnings": ["Early treatment can help prevent permanent joint damage", "Some medicines require infection monitoring"]
+    },
+    {
+      "disease": "Systemic Lupus Erythematosus",
+      "category": "Autoimmune",
+      "symptoms": ["Fatigue", "Joint pain", "Skin rashes", "Fever", "Organ-specific symptoms"],
+      "causes": ["Abnormal immune response with genetic and environmental factors"],
+      "risk_factors": ["Family history", "Female sex", "Sun exposure", "Certain medications"],
+      "diagnosis": ["ANA testing", "Specific autoantibodies", "Blood and urine tests", "Clinical assessment"],
+      "treatments": ["Disease-specific immunomodulation", "Sun protection", "Organ monitoring"],
+      "medications": ["Hydroxychloroquine", "Corticosteroids", "Immunosuppressive medicines", "Biologics in selected cases"],
+      "warnings": ["Can affect kidneys, brain, heart and other organs", "Treatment requires specialist monitoring"]
+    },
+    {
+      "disease": "Multiple Sclerosis",
+      "category": "Autoimmune/Neurological",
+      "symptoms": ["Vision problems", "Numbness", "Weakness", "Balance problems", "Fatigue"],
+      "causes": ["Immune-mediated damage to the central nervous system"],
+      "risk_factors": ["Family history", "Certain environmental factors", "Low vitamin D exposure", "Previous viral exposure"],
+      "diagnosis": ["Neurological examination", "MRI", "Cerebrospinal-fluid testing when needed"],
+      "treatments": ["Disease-modifying therapy", "Rehabilitation", "Treatment of relapses and symptoms"],
+      "medications": ["Disease-modifying therapies", "Corticosteroids for selected relapses"],
+      "warnings": ["Requires neurological follow-up", "Different disease forms require different treatments"]
+    },
+    {
+      "disease": "Type 1 Diabetes",
+      "category": "Autoimmune/Endocrine",
+      "symptoms": ["Increased thirst", "Frequent urination", "Weight loss", "Fatigue", "Blurred vision"],
+      "causes": ["Autoimmune destruction of insulin-producing pancreatic beta cells"],
+      "risk_factors": ["Family history", "Genetic susceptibility", "Environmental triggers"],
+      "diagnosis": ["Blood glucose", "HbA1c", "Autoantibody testing", "C-peptide in selected cases"],
+      "treatments": ["Lifelong insulin replacement", "Glucose monitoring", "Nutrition and activity planning"],
+      "medications": ["Insulin"],
+      "warnings": ["Insulin is essential", "Diabetic ketoacidosis is a medical emergency"]
+    },
+    {
+      "disease": "Celiac Disease",
+      "category": "Autoimmune/Digestive",
+      "symptoms": ["Diarrhea", "Bloating", "Abdominal pain", "Weight loss", "Fatigue"],
+      "causes": ["Immune reaction to gluten in genetically susceptible people"],
+      "risk_factors": ["Family history", "Other autoimmune diseases", "Certain genetic variants"],
+      "diagnosis": ["Celiac antibody testing", "Small-intestinal biopsy when indicated"],
+      "treatments": ["Strict lifelong gluten-free diet", "Correction of nutritional deficiencies"],
+      "medications": ["Usually no specific medication; supplements may be needed for deficiencies"],
+      "warnings": ["Do not start a gluten-free diet before diagnostic testing without medical advice because it can affect test results"]
+    },
+    {
+      "disease": "Hashimoto's Thyroiditis",
+      "category": "Autoimmune/Endocrine",
+      "symptoms": ["Fatigue", "Weight gain", "Cold intolerance", "Dry skin", "Constipation"],
+      "causes": ["Autoimmune destruction of thyroid tissue"],
+      "risk_factors": ["Family history", "Female sex", "Other autoimmune diseases"],
+      "diagnosis": ["TSH", "Free T4", "Thyroid antibodies"],
+      "treatments": ["Thyroid hormone replacement when hypothyroidism develops"],
+      "medications": ["Levothyroxine"],
+      "warnings": ["Dose requires monitoring through thyroid blood tests"]
+    },
+    {
+      "disease": "Huntington's Disease",
+      "category": "Rare/Neurological",
+      "symptoms": ["Involuntary movements", "Cognitive decline", "Mood changes", "Coordination problems"],
+      "causes": ["Inherited mutation in the HTT gene"],
+      "risk_factors": ["Affected parent", "Autosomal dominant inheritance"],
+      "diagnosis": ["Neurological examination", "Genetic testing", "Imaging when needed"],
+      "treatments": ["Symptom management", "Physical therapy", "Psychological and social support"],
+      "medications": ["Medicines for movement or psychiatric symptoms as prescribed"],
+      "warnings": ["Genetic counseling is important", "No medication currently cures the disease"]
+    },
+    {
+      "disease": "Cystic Fibrosis",
+      "category": "Rare/Genetic",
+      "symptoms": ["Chronic cough", "Frequent lung infections", "Thick mucus", "Digestive problems"],
+      "causes": ["CFTR gene mutations"],
+      "risk_factors": ["Inherited genetic mutations"],
+      "diagnosis": ["Newborn screening", "Sweat chloride test", "Genetic testing"],
+      "treatments": ["Airway clearance", "Nutritional support", "Infection management", "CFTR-modulator therapy for eligible mutations"],
+      "medications": ["CFTR modulators", "Inhaled therapies", "Antibiotics", "Pancreatic enzymes"],
+      "warnings": ["Requires lifelong specialist care", "Treatment depends on genotype and clinical condition"]
+    },
+    {
+      "disease": "Amyotrophic Lateral Sclerosis",
+      "category": "Rare/Neurological",
+      "symptoms": ["Progressive muscle weakness", "Muscle twitching", "Speech difficulty", "Swallowing difficulty"],
+      "causes": ["Degeneration of motor neurons; genetic and sporadic forms"],
+      "risk_factors": ["Family history", "Age", "Other factors under investigation"],
+      "diagnosis": ["Neurological examination", "EMG", "Nerve studies", "Imaging and laboratory tests to exclude other causes"],
+      "treatments": ["Multidisciplinary supportive care", "Respiratory support", "Nutritional support"],
+      "medications": ["Riluzole", "Edaravone in appropriate patients"],
+      "warnings": ["Progressive disease requiring specialist multidisciplinary care"]
+    },
+    {
+      "disease": "Marfan Syndrome",
+      "category": "Rare/Genetic",
+      "symptoms": ["Tall stature", "Long limbs", "Joint flexibility", "Eye problems", "Aortic enlargement"],
+      "causes": ["FBN1 gene mutation"],
+      "risk_factors": ["Family history", "Autosomal dominant inheritance"],
+      "diagnosis": ["Clinical criteria", "Genetic testing", "Echocardiography", "Eye examination"],
+      "treatments": ["Cardiovascular monitoring", "Eye care", "Surgery when indicated"],
+      "medications": ["Beta blockers", "ARBs in selected patients"],
+      "warnings": ["Aortic dissection can be life-threatening", "Regular cardiovascular monitoring is essential"]
+    },
+    {
+      "disease": "Gaucher Disease",
+      "category": "Rare/Metabolic",
+      "symptoms": ["Enlarged spleen", "Anemia", "Bone pain", "Fatigue", "Low platelets"],
+      "causes": ["Inherited deficiency of glucocerebrosidase"],
+      "risk_factors": ["Inherited genetic mutations"],
+      "diagnosis": ["Enzyme activity testing", "Genetic testing", "Blood tests"],
+      "treatments": ["Enzyme replacement therapy", "Substrate reduction therapy"],
+      "medications": ["Enzyme replacement therapies", "Substrate reduction therapies"],
+      "warnings": ["Requires specialist metabolic care", "Disease severity varies widely"]
+    },
+    {
+      "disease": "Progeria",
+      "category": "Rare/Genetic",
+      "symptoms": ["Very early aging appearance", "Growth failure", "Hair loss", "Joint problems", "Cardiovascular disease"],
+      "causes": ["LMNA gene mutation in classic Hutchinson-Gilford progeria"],
+      "risk_factors": ["Usually a new genetic mutation rather than inherited family disease"],
+      "diagnosis": ["Clinical assessment", "Genetic testing"],
+      "treatments": ["Specialist supportive care", "Cardiovascular monitoring"],
+      "medications": ["Lonafarnib for eligible patients", "Other medicines for complications"],
+      "warnings": ["Rare and serious condition requiring specialist multidisciplinary care"]
+    },
+    {
+      "disease": "COVID-19",
+      "category": "Infectious",
+      "symptoms": ["Fever", "Cough", "Sore throat", "Fatigue", "Shortness of breath", "Loss of taste or smell in some cases"],
+      "causes": ["SARS-CoV-2 virus"],
+      "risk_factors": ["Older age", "Certain chronic diseases", "Immunocompromise"],
+      "diagnosis": ["Antigen testing", "PCR testing", "Clinical assessment"],
+      "treatments": ["Supportive care", "Antiviral treatment for selected high-risk patients", "Oxygen for severe disease"],
+      "medications": ["Antivirals such as nirmatrelvir/ritonavir for eligible patients", "Other treatment according to severity"],
+      "warnings": ["Severe breathing difficulty, confusion or blue/gray skin require urgent care"]
+    },
+    {
+      "disease": "Hepatitis B",
+      "category": "Infectious/Liver",
+      "symptoms": ["Often none", "Fatigue", "Nausea", "Abdominal discomfort", "Jaundice"],
+      "causes": ["Hepatitis B virus"],
+      "risk_factors": ["Unprotected sexual exposure", "Blood exposure", "Perinatal transmission"],
+      "diagnosis": ["HBsAg", "HBV antibodies", "HBV DNA", "Liver tests"],
+      "treatments": ["Monitoring for inactive infection", "Antiviral therapy for selected chronic cases"],
+      "medications": ["Tenofovir", "Entecavir"],
+      "warnings": ["Chronic infection can cause cirrhosis and liver cancer", "Vaccination can prevent infection"]
+    },
+    {
+      "disease": "HIV Infection",
+      "category": "Infectious",
+      "symptoms": ["May initially cause flu-like symptoms", "Later immune deficiency", "Recurrent infections"],
+      "causes": ["Human immunodeficiency virus"],
+      "risk_factors": ["Unprotected sexual exposure", "Shared injection equipment", "Perinatal exposure"],
+      "diagnosis": ["HIV antigen/antibody testing", "Confirmatory testing", "Viral load testing"],
+      "treatments": ["Combination antiretroviral therapy"],
+      "medications": ["Integrase inhibitors", "NRTIs", "Other antiretroviral classes"],
+      "warnings": ["Treatment suppresses the virus but requires lifelong adherence", "Do not stop therapy without medical advice"]
+    },
+    {
+      "disease": "Cholera",
+      "category": "Infectious/Digestive",
+      "symptoms": ["Profuse watery diarrhea", "Vomiting", "Dehydration", "Muscle cramps"],
+      "causes": ["Vibrio cholerae contaminated food or water"],
+      "risk_factors": ["Unsafe water", "Poor sanitation", "Outbreak exposure"],
+      "diagnosis": ["Stool testing when available", "Clinical assessment"],
+      "treatments": ["Rapid oral or intravenous rehydration", "Antibiotics in selected severe cases"],
+      "medications": ["Oral rehydration solution", "Selected antibiotics"],
+      "warnings": ["Severe dehydration can be rapidly fatal", "Urgent rehydration is essential"]
+    },
+    {
+      "disease": "Salmonellosis",
+      "category": "Infectious/Digestive",
+      "symptoms": ["Diarrhea", "Fever", "Abdominal cramps", "Nausea", "Vomiting"],
+      "causes": ["Salmonella bacteria"],
+      "risk_factors": ["Contaminated food", "Poor food hygiene", "Animal exposure"],
+      "diagnosis": ["Stool culture or molecular testing"],
+      "treatments": ["Fluids", "Rest", "Antibiotics for selected severe or high-risk cases"],
+      "medications": ["Oral rehydration", "Antibiotics when indicated"],
+      "warnings": ["Severe illness can cause bloodstream infection", "Do not use antibiotics without medical indication"]
+    },
+    {
+      "disease": "Measles",
+      "category": "Infectious",
+      "symptoms": ["High fever", "Cough", "Runny nose", "Red eyes", "Widespread rash"],
+      "causes": ["Measles virus"],
+      "risk_factors": ["Lack of vaccination", "Exposure to infected people"],
+      "diagnosis": ["Clinical assessment", "Laboratory testing"],
+      "treatments": ["Supportive care", "Vitamin A according to clinical/public-health guidance"],
+      "medications": ["Fever-reducing medicines", "Vitamin A when indicated"],
+      "warnings": ["Highly contagious", "Can cause pneumonia and brain complications", "Vaccination is the main prevention"]
+    },
+    {
+      "disease": "Gastritis",
+      "category": "Digestive",
+      "symptoms": ["Upper abdominal pain", "Nausea", "Vomiting", "Indigestion"],
+      "causes": ["H. pylori infection", "NSAID use", "Alcohol", "Autoimmune disease"],
+      "risk_factors": ["NSAID use", "H. pylori", "Alcohol", "Older age"],
+      "diagnosis": ["Clinical assessment", "H. pylori testing", "Endoscopy when indicated"],
+      "treatments": ["Treat underlying cause", "Reduce stomach irritation"],
+      "medications": ["Proton pump inhibitors", "H2 blockers", "H. pylori eradication antibiotics when confirmed"],
+      "warnings": ["Vomiting blood or black stools require urgent medical care"]
+    },
+    {
+      "disease": "Peptic Ulcer Disease",
+      "category": "Digestive",
+      "symptoms": ["Upper abdominal pain", "Bloating", "Nausea", "Possible gastrointestinal bleeding"],
+      "causes": ["H. pylori infection", "NSAIDs"],
+      "risk_factors": ["H. pylori", "NSAID use", "Smoking"],
+      "diagnosis": ["H. pylori testing", "Endoscopy", "Blood tests when indicated"],
+      "treatments": ["Acid suppression", "H. pylori eradication", "Stopping causative NSAIDs when possible"],
+      "medications": ["Proton pump inhibitors", "H. pylori eradication antibiotics"],
+      "warnings": ["Perforation or gastrointestinal bleeding is an emergency"]
+    },
+    {
+      "disease": "Gastroesophageal Reflux Disease",
+      "category": "Digestive",
+      "symptoms": ["Heartburn", "Acid regurgitation", "Chest discomfort", "Chronic cough"],
+      "causes": ["Reflux of stomach contents into the esophagus"],
+      "risk_factors": ["Obesity", "Large meals", "Smoking", "Certain foods", "Pregnancy"],
+      "diagnosis": ["Clinical assessment", "Endoscopy or reflux testing when needed"],
+      "treatments": ["Weight management", "Meal-timing changes", "Acid suppression"],
+      "medications": ["Proton pump inhibitors", "H2 blockers", "Antacids"],
+      "warnings": ["Difficulty swallowing, bleeding or unexplained weight loss requires evaluation"]
+    },
+    {
+      "disease": "Irritable Bowel Syndrome",
+      "category": "Digestive",
+      "symptoms": ["Abdominal pain", "Bloating", "Diarrhea", "Constipation"],
+      "causes": ["Altered gut-brain interaction", "Changes in bowel motility and sensitivity"],
+      "risk_factors": ["Stress", "Previous gastrointestinal infection", "Food triggers"],
+      "diagnosis": ["Clinical criteria", "Tests to exclude other diseases when indicated"],
+      "treatments": ["Dietary modification", "Exercise", "Stress management", "Symptom-directed therapy"],
+      "medications": ["Antispasmodics", "Laxatives", "Antidiarrheals", "Selected antidepressants"],
+      "warnings": ["Blood in stool, fever, anemia or unexplained weight loss require evaluation"]
+    },
+    {
+      "disease": "Crohn's Disease",
+      "category": "Digestive/Autoimmune",
+      "symptoms": ["Abdominal pain", "Diarrhea", "Weight loss", "Fatigue", "Fever"],
+      "causes": ["Immune-mediated intestinal inflammation", "Genetic and environmental factors"],
+      "risk_factors": ["Family history", "Smoking", "Environmental factors"],
+      "diagnosis": ["Blood tests", "Stool tests", "Endoscopy", "Imaging"],
+      "treatments": ["Anti-inflammatory therapy", "Immunomodulators", "Biologics", "Surgery for complications"],
+      "medications": ["Corticosteroids for selected flares", "Immunomodulators", "Biologic therapies"],
+      "warnings": ["Can cause strictures, fistulas and nutritional deficiencies", "Requires specialist management"]
+    },
+    {
+      "disease": "Ulcerative Colitis",
+      "category": "Digestive/Autoimmune",
+      "symptoms": ["Bloody diarrhea", "Abdominal pain", "Urgency", "Fatigue"],
+      "causes": ["Immune-mediated inflammation of the colon"],
+      "risk_factors": ["Family history", "Immune factors", "Environmental factors"],
+      "diagnosis": ["Stool tests", "Colonoscopy", "Biopsy", "Blood tests"],
+      "treatments": ["Anti-inflammatory therapy", "Immunomodulators", "Biologics", "Surgery when necessary"],
+      "medications": ["Mesalamine", "Corticosteroids for selected flares", "Biologics"],
+      "warnings": ["Severe bleeding or severe abdominal symptoms require urgent care", "Long-term disease may increase colorectal cancer risk"]
+    },
+    {
+      "disease": "Hepatitis C",
+      "category": "Liver/Infectious",
+      "symptoms": ["Often none", "Fatigue", "Nausea", "Abdominal discomfort", "Jaundice"],
+      "causes": ["Hepatitis C virus"],
+      "risk_factors": ["Blood exposure", "Shared needles", "Past transfusion before screening programs"],
+      "diagnosis": ["HCV antibody test", "HCV RNA testing"],
+      "treatments": ["Direct-acting antiviral therapy"],
+      "medications": ["Direct-acting antiviral combinations"],
+      "warnings": ["Chronic infection can cause cirrhosis and liver cancer", "Modern therapy can cure most infections"]
+    },
+    {
+      "disease": "Cirrhosis",
+      "category": "Liver",
+      "symptoms": ["Fatigue", "Jaundice", "Abdominal swelling", "Leg swelling", "Easy bruising"],
+      "causes": ["Chronic liver injury", "Alcohol-associated liver disease", "Viral hepatitis", "Metabolic liver disease"],
+      "risk_factors": ["Chronic hepatitis", "Alcohol use", "Metabolic disease", "Obesity"],
+      "diagnosis": ["Liver tests", "Imaging", "Elastography", "Sometimes biopsy"],
+      "treatments": ["Treat underlying cause", "Manage complications", "Liver transplant for selected advanced cases"],
+      "medications": ["Complication-specific medicines", "Antiviral therapy when indicated"],
+      "warnings": ["Vomiting blood, confusion or severe abdominal swelling requires urgent care"]
+    },
+    {
+      "disease": "Fatty Liver Disease",
+      "category": "Liver/Metabolic",
+      "symptoms": ["Often none", "Fatigue", "Mild abdominal discomfort"],
+      "causes": ["Fat accumulation in the liver associated with metabolic dysfunction"],
+      "risk_factors": ["Obesity", "Type 2 diabetes", "High cholesterol", "Metabolic syndrome"],
+      "diagnosis": ["Liver blood tests", "Ultrasound", "Elastography", "Other tests when needed"],
+      "treatments": ["Weight management", "Physical activity", "Management of diabetes and lipids"],
+      "medications": ["Treatment of associated metabolic conditions", "Specific therapies for selected patients"],
+      "warnings": ["Some patients progress to fibrosis and cirrhosis", "Alcohol and medications should be discussed with a clinician"]
+    },
+    {
+      "disease": "Alcohol-Associated Liver Disease",
+      "category": "Liver",
+      "symptoms": ["Fatigue", "Abdominal pain", "Jaundice", "Abdominal swelling"],
+      "causes": ["Long-term harmful alcohol exposure"],
+      "risk_factors": ["Heavy alcohol consumption", "Poor nutrition", "Genetic susceptibility"],
+      "diagnosis": ["Liver blood tests", "Imaging", "Clinical history"],
+      "treatments": ["Stopping alcohol exposure", "Nutritional support", "Treatment of liver complications"],
+      "medications": ["Complication-specific medicines", "Alcohol-use-disorder treatment when appropriate"],
+      "warnings": ["Severe withdrawal after stopping heavy alcohol use can be dangerous and may require medical supervision"]
+    },
+    {
+      "disease": "Autoimmune Hepatitis",
+      "category": "Liver/Autoimmune",
+      "symptoms": ["Fatigue", "Jaundice", "Abdominal discomfort", "Joint pain"],
+      "causes": ["Immune system attacking liver tissue"],
+      "risk_factors": ["Other autoimmune diseases", "Genetic susceptibility"],
+      "diagnosis": ["Liver enzymes", "Autoantibodies", "Immunoglobulins", "Liver biopsy in selected cases"],
+      "treatments": ["Immunosuppressive therapy", "Monitoring for cirrhosis"],
+      "medications": ["Corticosteroids", "Azathioprine in appropriate patients"],
+      "warnings": ["Untreated disease can progress to cirrhosis", "Treatment requires monitoring"]
+    },
+    {
+      "disease": "Hemochromatosis",
+      "category": "Liver/Genetic",
+      "symptoms": ["Fatigue", "Joint pain", "Skin darkening", "Liver problems", "Diabetes"],
+      "causes": ["Inherited excessive iron absorption"],
+      "risk_factors": ["Genetic mutations", "Family history"],
+      "diagnosis": ["Transferrin saturation", "Ferritin", "Genetic testing"],
+      "treatments": ["Regular therapeutic blood removal", "Management of organ complications"],
+      "medications": ["Iron chelation in selected patients unable to undergo phlebotomy"],
+      "warnings": ["Excess iron can damage the liver, heart and endocrine organs"]
+    },
+    {
+      "disease": "Iron-Deficiency Anemia",
+      "category": "Blood",
+      "symptoms": ["Fatigue", "Pale skin", "Shortness of breath", "Dizziness", "Weakness"],
+      "causes": ["Blood loss", "Low iron intake", "Poor absorption", "Increased requirements"],
+      "risk_factors": ["Heavy menstrual bleeding", "Pregnancy", "Gastrointestinal blood loss", "Poor nutrition"],
+      "diagnosis": ["CBC", "Ferritin", "Iron studies"],
+      "treatments": ["Treat cause of iron loss", "Iron replacement"],
+      "medications": ["Oral iron", "Intravenous iron when indicated"],
+      "warnings": ["The cause of unexplained iron deficiency should be investigated", "Do not take iron unnecessarily"]
+    },
+    {
+      "disease": "Sickle Cell Disease",
+      "category": "Blood/Genetic",
+      "symptoms": ["Pain crises", "Anemia", "Fatigue", "Jaundice", "Infections"],
+      "causes": ["Inherited hemoglobin mutation"],
+      "risk_factors": ["Inheritance of disease-causing hemoglobin variants"],
+      "diagnosis": ["Hemoglobin testing", "Genetic testing", "Newborn screening"],
+      "treatments": ["Pain management", "Hydration", "Infection prevention", "Disease-modifying therapy"],
+      "medications": ["Hydroxyurea", "Pain medicines", "Other specialist therapies"],
+      "warnings": ["Severe pain, fever or breathing problems require urgent medical care"]
+    },
+    {
+      "disease": "Thalassemia",
+      "category": "Blood/Genetic",
+      "symptoms": ["Anemia", "Fatigue", "Pale skin", "Growth problems in severe disease"],
+      "causes": ["Inherited defects in hemoglobin production"],
+      "risk_factors": ["Family history", "Genetic ancestry associated with thalassemia variants"],
+      "diagnosis": ["CBC", "Hemoglobin analysis", "Genetic testing"],
+      "treatments": ["Blood transfusions for severe disease", "Iron overload management", "Stem-cell transplantation in selected patients"],
+      "medications": ["Iron chelators", "Other specialist therapies"],
+      "warnings": ["Repeated transfusions can cause iron overload", "Specialist hematology care is needed"]
+    },
+    {
+      "disease": "Hemophilia",
+      "category": "Blood/Genetic",
+      "symptoms": ["Prolonged bleeding", "Easy bruising", "Joint bleeding", "Muscle bleeding"],
+      "causes": ["Inherited clotting-factor deficiency"],
+      "risk_factors": ["Family history", "X-linked inheritance for common forms"],
+      "diagnosis": ["Clotting tests", "Factor assays", "Genetic testing"],
+      "treatments": ["Clotting-factor replacement", "Bleeding prevention"],
+      "medications": ["Factor VIII or IX replacement", "Other hemostatic therapies"],
+      "warnings": ["Bleeding into the brain or airway is an emergency", "Treatment should follow a hematology plan"]
+    },
+    {
+      "disease": "Leukemia",
+      "category": "Blood/Cancer",
+      "symptoms": ["Fatigue", "Frequent infections", "Easy bruising", "Fever", "Weight loss"],
+      "causes": ["Abnormal growth of blood-forming cells due to genetic changes"],
+      "risk_factors": ["Certain genetic syndromes", "Previous radiation or chemotherapy", "Some chemical exposures"],
+      "diagnosis": ["CBC", "Peripheral blood examination", "Bone marrow testing", "Genetic testing"],
+      "treatments": ["Chemotherapy", "Targeted therapy", "Immunotherapy", "Stem-cell transplantation"],
+      "medications": ["Chemotherapy agents", "Targeted therapies", "Immunotherapies"],
+      "warnings": ["Requires specialist oncology/hematology care", "Treatment varies by leukemia type"]
+    },
+    {
+      "disease": "Lymphoma",
+      "category": "Blood/Cancer",
+      "symptoms": ["Painless swollen lymph nodes", "Fever", "Night sweats", "Weight loss", "Fatigue"],
+      "causes": ["Abnormal lymphocyte growth"],
+      "risk_factors": ["Immune suppression", "Certain infections", "Family history"],
+      "diagnosis": ["Lymph-node biopsy", "Blood tests", "CT/PET imaging"],
+      "treatments": ["Chemotherapy", "Immunotherapy", "Radiotherapy", "Stem-cell transplantation in selected cases"],
+      "medications": ["Chemotherapy", "Monoclonal antibodies", "Targeted therapies"],
+      "warnings": ["Treatment depends on lymphoma subtype and stage"]
+    },
+    {
+      "disease": "Coronary Artery Disease",
+      "category": "Heart",
+      "symptoms": ["Chest discomfort", "Shortness of breath", "Fatigue", "Reduced exercise tolerance"],
+      "causes": ["Atherosclerosis of coronary arteries"],
+      "risk_factors": ["Smoking", "Hypertension", "Diabetes", "High cholesterol", "Obesity", "Family history"],
+      "diagnosis": ["ECG", "Stress testing", "CT coronary imaging", "Coronary angiography when indicated"],
+      "treatments": ["Lifestyle modification", "Medical therapy", "Stenting or bypass surgery in selected patients"],
+      "medications": ["Statins", "Antiplatelet medicines", "Beta blockers", "ACE inhibitors when indicated"],
+      "warnings": ["New or severe chest pain may indicate a heart attack and requires emergency care"]
+    },
+    {
+      "disease": "Heart Failure",
+      "category": "Heart",
+      "symptoms": ["Shortness of breath", "Leg swelling", "Fatigue", "Difficulty lying flat", "Rapid weight gain from fluid"],
+      "causes": ["Coronary artery disease", "Hypertension", "Cardiomyopathy", "Valve disease"],
+      "risk_factors": ["Heart disease", "Hypertension", "Diabetes", "Obesity"],
+      "diagnosis": ["Echocardiogram", "ECG", "Blood tests", "Chest imaging"],
+      "treatments": ["Lifestyle management", "Heart-failure medicines", "Devices or surgery in selected cases"],
+      "medications": ["ACE inhibitors/ARBs/ARNIs", "Beta blockers", "Diuretics", "SGLT2 inhibitors"],
+      "warnings": ["Sudden severe breathlessness or chest pain requires urgent care"]
+    },
+    {
+      "disease": "Atrial Fibrillation",
+      "category": "Heart",
+      "symptoms": ["Palpitations", "Irregular heartbeat", "Fatigue", "Shortness of breath", "Dizziness"],
+      "causes": ["Abnormal electrical activity in the atria"],
+      "risk_factors": ["Age", "Hypertension", "Heart disease", "Diabetes", "Thyroid disease"],
+      "diagnosis": ["ECG", "Holter monitoring", "Echocardiography"],
+      "treatments": ["Rate control", "Rhythm control", "Stroke prevention"],
+      "medications": ["Beta blockers", "Rate-control calcium channel blockers", "Anticoagulants", "Antiarrhythmics in selected patients"],
+      "warnings": ["Stroke risk must be assessed", "Sudden neurological symptoms require emergency care"]
+    },
+    {
+      "disease": "Cardiomyopathy",
+      "category": "Heart",
+      "symptoms": ["Shortness of breath", "Fatigue", "Swelling", "Palpitations", "Fainting"],
+      "causes": ["Genetic disease", "Infections", "Toxins", "Metabolic disease", "Unknown causes"],
+      "risk_factors": ["Family history", "Certain infections", "Alcohol or toxin exposure", "Systemic diseases"],
+      "diagnosis": ["ECG", "Echocardiogram", "Cardiac MRI", "Genetic testing when indicated"],
+      "treatments": ["Heart-failure therapy", "Arrhythmia treatment", "Implanted devices", "Transplantation in severe cases"],
+      "medications": ["Heart-failure medicines", "Antiarrhythmics when indicated"],
+      "warnings": ["Some forms carry a risk of dangerous arrhythmias and sudden cardiac death"]
+    },
+    {
+      "disease": "Heart Valve Disease",
+      "category": "Heart",
+      "symptoms": ["Shortness of breath", "Fatigue", "Chest discomfort", "Fainting", "Swelling"],
+      "causes": ["Valve degeneration", "Congenital abnormalities", "Rheumatic disease", "Infection"],
+      "risk_factors": ["Age", "Congenital disease", "Previous rheumatic fever", "Endocarditis"],
+      "diagnosis": ["Echocardiogram", "ECG", "Chest imaging"],
+      "treatments": ["Monitoring", "Medication for symptoms", "Valve repair or replacement"],
+      "medications": ["Diuretics", "Anticoagulants for selected valve conditions"],
+      "warnings": ["Severe valve disease may require surgery or intervention"]
+    },
+    {
+      "disease": "Pericarditis",
+      "category": "Heart",
+      "symptoms": ["Sharp chest pain", "Pain worse with deep breathing", "Fever", "Shortness of breath"],
+      "causes": ["Viral infection", "Autoimmune disease", "Kidney disease", "Other inflammatory causes"],
+      "risk_factors": ["Recent infection", "Autoimmune disorders", "Certain medical conditions"],
+      "diagnosis": ["ECG", "Echocardiogram", "Blood tests", "Imaging"],
+      "treatments": ["Anti-inflammatory treatment", "Treatment of underlying cause"],
+      "medications": ["NSAIDs", "Colchicine", "Corticosteroids in selected cases"],
+      "warnings": ["Chest pain requires evaluation because heart attack and other emergencies can mimic it"]
+    },
+    {
+      "disease": "Hypothyroidism",
+      "category": "Hormonal/Endocrine",
+      "symptoms": ["Fatigue", "Weight gain", "Cold intolerance", "Constipation", "Dry skin"],
+      "causes": ["Hashimoto's disease", "Thyroid surgery", "Iodine imbalance", "Certain medicines"],
+      "risk_factors": ["Family history", "Autoimmune disease", "Older age"],
+      "diagnosis": ["TSH", "Free T4"],
+      "treatments": ["Thyroid hormone replacement"],
+      "medications": ["Levothyroxine"],
+      "warnings": ["Dose should be adjusted according to thyroid blood tests"]
+    },
+    {
+      "disease": "Hyperthyroidism",
+      "category": "Hormonal/Endocrine",
+      "symptoms": ["Weight loss", "Fast heartbeat", "Anxiety", "Heat intolerance", "Tremor"],
+      "causes": ["Graves disease", "Thyroid nodules", "Thyroid inflammation"],
+      "risk_factors": ["Family history", "Autoimmune disease", "Female sex"],
+      "diagnosis": ["TSH", "Free T4/T3", "Thyroid antibodies", "Imaging when needed"],
+      "treatments": ["Antithyroid therapy", "Radioactive iodine", "Surgery in selected cases"],
+      "medications": ["Methimazole", "Beta blockers for symptoms"],
+      "warnings": ["Very rapid heartbeat, fever and confusion can indicate thyroid storm and require emergency care"]
+    },
+    {
+      "disease": "Cushing Syndrome",
+      "category": "Hormonal/Endocrine",
+      "symptoms": ["Weight gain", "Round face", "Easy bruising", "Muscle weakness", "High blood pressure"],
+      "causes": ["Excess cortisol", "Long-term corticosteroid use", "Cortisol-producing tumors"],
+      "risk_factors": ["Long-term corticosteroid therapy", "Certain endocrine tumors"],
+      "diagnosis": ["Cortisol testing", "ACTH testing", "Imaging to identify cause"],
+      "treatments": ["Treat underlying cause", "Gradual reduction of prescribed steroids when appropriate", "Surgery for tumors"],
+      "medications": ["Cortisol-lowering medicines in selected patients"],
+      "warnings": ["Do not suddenly stop long-term corticosteroids"]
+    },
+    {
+      "disease": "Addison's Disease",
+      "category": "Hormonal/Endocrine",
+      "symptoms": ["Fatigue", "Weight loss", "Low blood pressure", "Skin darkening", "Salt craving"],
+      "causes": ["Autoimmune destruction of adrenal glands", "Infections", "Other adrenal damage"],
+      "risk_factors": ["Autoimmune disease", "Adrenal disease"],
+      "diagnosis": ["Cortisol", "ACTH", "ACTH stimulation test", "Electrolytes"],
+      "treatments": ["Lifelong hormone replacement", "Stress-dose steroids during illness when instructed"],
+      "medications": ["Hydrocortisone or other glucocorticoids", "Fludrocortisone"],
+      "warnings": ["Adrenal crisis is life-threatening and requires emergency treatment", "Never stop replacement therapy without medical guidance"]
+    },
+    {
+      "disease": "Polycystic Ovary Syndrome",
+      "category": "Hormonal/Reproductive",
+      "symptoms": ["Irregular periods", "Excess hair growth", "Acne", "Difficulty with ovulation"],
+      "causes": ["Hormonal and metabolic dysfunction"],
+      "risk_factors": ["Family history", "Insulin resistance", "Obesity"],
+      "diagnosis": ["Clinical assessment", "Hormone tests", "Exclusion of other causes", "Ultrasound when appropriate"],
+      "treatments": ["Lifestyle management", "Cycle regulation", "Treatment of metabolic risk", "Fertility treatment when needed"],
+      "medications": ["Combined hormonal contraceptives", "Metformin", "Anti-androgen medicines in selected patients"],
+      "warnings": ["Treatment depends on whether the goal is cycle control, acne/hair treatment, or pregnancy"]
+    },
+    {
+      "disease": "Growth Hormone Deficiency",
+      "category": "Hormonal/Endocrine",
+      "symptoms": ["Poor growth in children", "Reduced muscle mass", "Low energy", "Changes in body composition"],
+      "causes": ["Pituitary disease", "Genetic conditions", "Brain injury", "Unknown causes"],
+      "risk_factors": ["Pituitary disorders", "Brain injury", "Certain genetic conditions"],
+      "diagnosis": ["Growth assessment", "IGF-1", "Growth-hormone stimulation testing", "Pituitary imaging"],
+      "treatments": ["Growth hormone replacement in eligible patients"],
+      "medications": ["Recombinant growth hormone"],
+      "warnings": ["Requires endocrinologist supervision and monitoring"]
+    },
+    {
+      "disease": "Generalized Anxiety Disorder",
+      "category": "Mental Health",
+      "symptoms": ["Excessive worry", "Restlessness", "Muscle tension", "Sleep problems", "Difficulty concentrating"],
+      "causes": ["Genetic", "Brain and stress-related factors", "Environmental factors"],
+      "risk_factors": ["Chronic stress", "Family history", "Trauma", "Other mental-health conditions"],
+      "diagnosis": ["Clinical psychiatric assessment", "Validated questionnaires"],
+      "treatments": ["Psychotherapy", "Stress management", "Lifestyle measures", "Medication when appropriate"],
+      "medications": ["SSRIs", "SNRIs", "Other clinician-prescribed medicines"],
+      "warnings": ["Medication should not be started or stopped without professional guidance", "Seek urgent help for suicidal thoughts"]
+    },
+    {
+      "disease": "Major Depressive Disorder",
+      "category": "Mental Health",
+      "symptoms": ["Persistent low mood", "Loss of interest", "Sleep changes", "Appetite changes", "Low energy", "Difficulty concentrating"],
+      "causes": ["Genetic", "Biological", "Psychological", "Environmental factors"],
+      "risk_factors": ["Family history", "Trauma", "Chronic stress", "Other illnesses"],
+      "diagnosis": ["Clinical mental-health assessment"],
+      "treatments": ["Psychotherapy", "Lifestyle support", "Antidepressant medication", "Other specialist treatments for severe cases"],
+      "medications": ["SSRIs", "SNRIs", "Other antidepressants"],
+      "warnings": ["Suicidal thoughts require immediate professional/emergency support", "Antidepressants should be managed by a clinician"]
+    },
+    {
+      "disease": "Panic Disorder",
+      "category": "Mental Health",
+      "symptoms": ["Sudden panic attacks", "Rapid heartbeat", "Shortness of breath", "Chest discomfort", "Fear of losing control"],
+      "causes": ["Combination of genetic, biological and psychological factors"],
+      "risk_factors": ["Family history", "Stress", "Trauma", "Other anxiety disorders"],
+      "diagnosis": ["Clinical assessment", "Exclusion of medical causes when appropriate"],
+      "treatments": ["Cognitive behavioral therapy", "Medication", "Breathing and coping strategies"],
+      "medications": ["SSRIs", "SNRIs", "Other medicines under medical supervision"],
+      "warnings": ["First-time severe chest pain or breathing difficulty should be medically evaluated"]
+    },
+    {
+      "disease": "Obsessive-Compulsive Disorder",
+      "category": "Mental Health",
+      "symptoms": ["Intrusive thoughts", "Repetitive behaviors", "Compulsions", "Distress from unwanted thoughts"],
+      "causes": ["Genetic", "Neurobiological", "Environmental factors"],
+      "risk_factors": ["Family history", "Stress", "Other psychiatric conditions"],
+      "diagnosis": ["Clinical psychiatric assessment"],
+      "treatments": ["Exposure and response prevention", "Cognitive behavioral therapy", "Medication"],
+      "medications": ["SSRIs", "Other specialist-prescribed medicines"],
+      "warnings": ["Treatment may take time", "Medication changes should be supervised"]
+    },
+    {
+      "disease": "Post-Traumatic Stress Disorder",
+      "category": "Mental Health",
+      "symptoms": ["Intrusive memories", "Nightmares", "Avoidance", "Hypervigilance", "Sleep problems"],
+      "causes": ["Exposure to traumatic events"],
+      "risk_factors": ["Severe trauma", "Previous trauma", "Limited social support", "Previous mental-health difficulties"],
+      "diagnosis": ["Clinical psychiatric assessment"],
+      "treatments": ["Trauma-focused psychotherapy", "Supportive care", "Medication when appropriate"],
+      "medications": ["SSRIs", "Other clinician-prescribed medicines"],
+      "warnings": ["Self-harm or suicidal thoughts require urgent professional support"]
+    },
+    {
+      "disease": "Bipolar Disorder",
+      "category": "Mental Health",
+      "symptoms": ["Episodes of depression", "Episodes of mania or hypomania", "Sleep changes", "Mood changes"],
+      "causes": ["Genetic", "Neurobiological", "Environmental factors"],
+      "risk_factors": ["Family history", "Stress", "Sleep disruption"],
+      "diagnosis": ["Comprehensive psychiatric assessment", "Mood history"],
+      "treatments": ["Mood-stabilizing therapy", "Psychotherapy", "Sleep and lifestyle management"],
+      "medications": ["Lithium", "Valproate", "Lamotrigine", "Atypical antipsychotics"],
+      "warnings": ["Some antidepressants can worsen mania in certain patients", "Medication requires psychiatric supervision"]
+    }
+,
+    {
+  
+  
+    "disease": "Schizophrenia",
+    "category": "Mental Health",
+    "symptoms": [
+      "Hallucinations",
+      "Delusions",
+      "Disorganized thinking",
+      "Social withdrawal",
+      "Reduced motivation"
+    ],
+    "causes": [
+      "Combination of genetic factors",
+      "Brain chemistry and development",
+      "Environmental factors"
+    ],
+    "risk_factors": [
+      "Family history",
+      "Certain prenatal complications",
+      "Substance use",
+      "High levels of stress"
+    ],
+    "diagnosis": [
+      "Psychiatric evaluation",
+      "Medical history",
+      "Assessment of symptoms and behavior"
+    ],
+    "treatments": [
+      "Antipsychotic treatment",
+      "Psychotherapy",
+      "Social and vocational support"
+    ],
+    "medications": [
+      "Antipsychotic medications such as risperidone or olanzapine"
+    ],
+    "warnings": [
+      "Requires professional psychiatric assessment",
+      "Do not start or stop psychiatric medication without medical supervision"
+    ]
+  },
+  {
+    "disease": "Social Anxiety Disorder",
+    "category": "Mental Health",
+    "symptoms": [
+      "Intense fear of social situations",
+      "Fear of being judged",
+      "Avoidance of social activities",
+      "Rapid heartbeat",
+      "Sweating"
+    ],
+    "causes": [
+      "Genetic factors",
+      "Brain chemistry",
+      "Negative social experiences"
+    ],
+    "risk_factors": [
+      "Family history",
+      "Childhood shyness",
+      "Bullying",
+      "Traumatic social experiences"
+    ],
+    "diagnosis": [
+      "Psychological evaluation",
+      "Clinical interview"
+    ],
+    "treatments": [
+      "Cognitive behavioral therapy",
+      "Exposure-based therapy",
+      "Medication when clinically appropriate"
+    ],
+    "medications": [
+      "SSRIs may be prescribed by clinicians"
+    ],
+    "warnings": [
+      "Symptoms can overlap with normal shyness",
+      "Professional assessment is needed for diagnosis"
+    ]
+  },
+  {
+    "disease": "Specific Phobia",
+    "category": "Mental Health",
+    "symptoms": [
+      "Intense fear of a specific object or situation",
+      "Avoidance",
+      "Panic symptoms",
+      "Rapid heartbeat",
+      "Sweating"
+    ],
+    "causes": [
+      "Previous traumatic experience",
+      "Learned fear",
+      "Genetic and environmental factors"
+    ],
+    "risk_factors": [
+      "Family history",
+      "Childhood experiences",
+      "Other anxiety disorders"
+    ],
+    "diagnosis": [
+      "Psychological evaluation",
+      "Clinical interview"
+    ],
+    "treatments": [
+      "Exposure therapy",
+      "Cognitive behavioral therapy"
+    ],
+    "medications": [
+      "Medication may occasionally be considered by a clinician"
+    ],
+    "warnings": [
+      "Avoidance can worsen functional impairment",
+      "Diagnosis should be made by a qualified professional"
+    ]
+  },
+  {
+    "disease": "Attention-Deficit/Hyperactivity Disorder",
+    "category": "Mental Health",
+    "symptoms": [
+      "Difficulty sustaining attention",
+      "Impulsivity",
+      "Hyperactivity",
+      "Difficulty organizing tasks",
+      "Forgetfulness"
+    ],
+    "causes": [
+      "Genetic factors",
+      "Brain development",
+      "Environmental influences"
+    ],
+    "risk_factors": [
+      "Family history",
+      "Premature birth",
+      "Certain prenatal exposures"
+    ],
+    "diagnosis": [
+      "Clinical assessment",
+      "Behavioral history",
+      "Assessment across different settings"
+    ],
+    "treatments": [
+      "Behavioral therapy",
+      "Educational support",
+      "Medication when appropriate"
+    ],
+    "medications": [
+      "Stimulant or non-stimulant medications may be prescribed"
+    ],
+    "warnings": [
+      "Normal variations in attention should not automatically be considered ADHD",
+      "Diagnosis requires professional assessment"
+    ]
+  },
+  {
+    "disease": "Anorexia Nervosa",
+    "category": "Mental Health",
+    "symptoms": [
+      "Severely restricted food intake",
+      "Intense fear of gaining weight",
+      "Distorted body image",
+      "Significant weight loss",
+      "Weakness"
+    ],
+    "causes": [
+      "Combination of biological",
+      "Psychological",
+      "Social and environmental factors"
+    ],
+    "risk_factors": [
+      "Family history",
+      "Body image concerns",
+      "Certain personality traits",
+      "Social pressure"
+    ],
+    "diagnosis": [
+      "Psychiatric assessment",
+      "Physical examination",
+      "Nutritional assessment"
+    ],
+    "treatments": [
+      "Nutritional rehabilitation",
+      "Psychotherapy",
+      "Medical monitoring"
+    ],
+    "medications": [
+      "Medication may be used for associated symptoms when clinically appropriate"
+    ],
+    "warnings": [
+      "Can cause serious medical complications",
+      "Severe cases may require urgent medical care"
+    ]
+  },
+  {
+    "disease": "Bulimia Nervosa",
+    "category": "Mental Health",
+    "symptoms": [
+      "Repeated binge eating",
+      "Compensatory behaviors",
+      "Vomiting",
+      "Excessive exercise",
+      "Concern about body weight"
+    ],
+    "causes": [
+      "Biological factors",
+      "Psychological factors",
+      "Social and environmental factors"
+    ],
+    "risk_factors": [
+      "Body image concerns",
+      "Family history",
+      "Dieting",
+      "Psychological stress"
+    ],
+    "diagnosis": [
+      "Psychological evaluation",
+      "Physical examination",
+      "Clinical history"
+    ],
+    "treatments": [
+      "Psychotherapy",
+      "Nutritional support",
+      "Medical monitoring"
+    ],
+    "medications": [
+      "Certain antidepressants may be prescribed by clinicians"
+    ],
+    "warnings": [
+      "Repeated vomiting can cause dangerous electrolyte abnormalities",
+      "Professional treatment is important"
+    ]
+  },
+  {
+    "disease": "Insomnia Disorder",
+    "category": "Mental Health",
+    "symptoms": [
+      "Difficulty falling asleep",
+      "Difficulty staying asleep",
+      "Early awakening",
+      "Daytime fatigue",
+      "Difficulty concentrating"
+    ],
+    "causes": [
+      "Stress",
+      "Anxiety",
+      "Depression",
+      "Medical conditions",
+      "Poor sleep habits"
+    ],
+    "risk_factors": [
+      "Chronic stress",
+      "Irregular sleep schedule",
+      "Mental health conditions",
+      "Certain medications"
+    ],
+    "diagnosis": [
+      "Sleep history",
+      "Clinical assessment",
+      "Sleep diary when appropriate"
+    ],
+    "treatments": [
+      "Cognitive behavioral therapy for insomnia",
+      "Sleep-habit improvement",
+      "Treatment of underlying conditions"
+    ],
+    "medications": [
+      "Sleep medications may sometimes be prescribed"
+    ],
+    "warnings": [
+      "Persistent insomnia should be medically evaluated",
+      "Do not self-medicate with sleeping pills"
+    ]
+  },
+  {
+    "disease": "Substance Use Disorder",
+    "category": "Mental Health",
+    "symptoms": [
+      "Strong cravings",
+      "Loss of control over substance use",
+      "Continued use despite problems",
+      "Withdrawal symptoms",
+      "Reduced ability to meet responsibilities"
+    ],
+    "causes": [
+      "Genetic factors",
+      "Brain reward-system changes",
+      "Psychological factors",
+      "Environmental factors"
+    ],
+    "risk_factors": [
+      "Family history",
+      "Early substance exposure",
+      "Trauma",
+      "Mental health disorders"
+    ],
+    "diagnosis": [
+      "Clinical interview",
+      "Substance-use assessment",
+      "Medical evaluation"
+    ],
+    "treatments": [
+      "Behavioral therapy",
+      "Support programs",
+      "Medical treatment when appropriate"
+    ],
+    "medications": [
+      "Medication depends on the specific substance and clinical situation"
+    ],
+    "warnings": [
+      "Suddenly stopping some substances can be medically dangerous",
+      "Professional medical support may be required"
+    ]
+  },
+  {
+    "disease": "Autism Spectrum Disorder",
+    "category": "Mental Health",
+    "symptoms": [
+      "Differences in social communication",
+      "Restricted or repetitive behaviors",
+      "Sensory sensitivities",
+      "Difficulty with changes in routine"
+    ],
+    "causes": [
+      "Complex combination of genetic and developmental factors"
+    ],
+    "risk_factors": [
+      "Genetic factors",
+      "Family history",
+      "Certain prenatal or developmental factors"
+    ],
+    "diagnosis": [
+      "Developmental assessment",
+      "Behavioral assessment",
+      "Clinical evaluation"
+    ],
+    "treatments": [
+      "Behavioral interventions",
+      "Speech and language support",
+      "Occupational support",
+      "Educational support"
+    ],
+    "medications": [
+      "Medication may be used for specific associated symptoms"
+    ],
+    "warnings": [
+      "Autism is a spectrum with substantial individual variation",
+      "Diagnosis requires qualified developmental or mental-health professionals"
+    ]
+  },
+  {
+    "disease": "Borderline Personality Disorder",
+    "category": "Mental Health",
+    "symptoms": [
+      "Emotional instability",
+      "Unstable relationships",
+      "Fear of abandonment",
+      "Impulsive behavior",
+      "Disturbed self-image"
+    ],
+    "causes": [
+      "Combination of genetic",
+      "Environmental",
+      "Developmental factors"
+    ],
+    "risk_factors": [
+      "Childhood trauma",
+      "Family history",
+      "Unstable relationships",
+      "Environmental stress"
+    ],
+    "diagnosis": [
+      "Psychiatric evaluation",
+      "Clinical interview",
+      "Assessment of long-term behavioral patterns"
+    ],
+    "treatments": [
+      "Psychotherapy",
+      "Dialectical behavior therapy",
+      "Supportive treatment"
+    ],
+    "medications": [
+      "Medication may be used for specific symptoms or co-occurring disorders"
+    ],
+    "warnings": [
+      "Professional mental-health assessment is required",
+      "Self-harm or suicidal thoughts require urgent professional help"
+    ]
+  },
+
+  {
+    "disease": "Gingivitis",
+    "category": "Oral Disease",
+    "symptoms": [
+      "Red gums",
+      "Swollen gums",
+      "Bleeding during brushing",
+      "Bad breath",
+      "Tender gums"
+    ],
+    "causes": [
+      "Plaque buildup",
+      "Poor oral hygiene"
+    ],
+    "risk_factors": [
+      "Poor brushing and flossing",
+      "Smoking",
+      "Diabetes",
+      "Certain medications"
+    ],
+    "diagnosis": [
+      "Dental examination",
+      "Examination of gums"
+    ],
+    "treatments": [
+      "Professional dental cleaning",
+      "Improved oral hygiene",
+      "Regular brushing and flossing"
+    ],
+    "medications": [
+      "Antiseptic mouthwash may be recommended by a dental professional"
+    ],
+    "warnings": [
+      "Untreated gingivitis can progress to periodontal disease",
+      "Persistent gum bleeding should be evaluated by a dentist"
+    ]
+  },
+  {
+    "disease": "Periodontitis",
+    "category": "Oral Disease",
+    "symptoms": [
+      "Bleeding gums",
+      "Swollen gums",
+      "Persistent bad breath",
+      "Receding gums",
+      "Loose teeth"
+    ],
+    "causes": [
+      "Long-term plaque buildup",
+      "Untreated gingivitis"
+    ],
+    "risk_factors": [
+      "Poor oral hygiene",
+      "Smoking",
+      "Diabetes",
+      "Family history"
+    ],
+    "diagnosis": [
+      "Dental examination",
+      "Periodontal pocket measurement",
+      "Dental X-rays when necessary"
+    ],
+    "treatments": [
+      "Professional deep cleaning",
+      "Improved oral hygiene",
+      "Periodontal procedures when necessary"
+    ],
+    "medications": [
+      "Antibiotics may sometimes be used under dental supervision"
+    ],
+    "warnings": [
+      "Can cause bone and tooth loss if advanced",
+      "Requires professional dental treatment"
+    ]
+  },
+  {
+    "disease": "Dental Caries",
+    "category": "Oral Disease",
+    "symptoms": [
+      "Toothache",
+      "Tooth sensitivity",
+      "Visible cavities",
+      "Pain when eating sweet or cold foods"
+    ],
+    "causes": [
+      "Bacteria and dental plaque",
+      "Frequent sugar exposure",
+      "Acid production that damages tooth enamel"
+    ],
+    "risk_factors": [
+      "High sugar intake",
+      "Poor oral hygiene",
+      "Low fluoride exposure",
+      "Dry mouth"
+    ],
+    "diagnosis": [
+      "Dental examination",
+      "Dental X-rays when needed"
+    ],
+    "treatments": [
+      "Fluoride treatment",
+      "Dental fillings",
+      "Root canal treatment for advanced disease"
+    ],
+    "medications": [
+      "Fluoride products may be recommended by dental professionals"
+    ],
+    "warnings": [
+      "Untreated cavities can lead to infection and tooth loss",
+      "Regular dental examinations are recommended"
+    ]
+  },
+  {
+    "disease": "Oral Thrush",
+    "category": "Oral Disease",
+    "symptoms": [
+      "White patches in the mouth",
+      "Soreness",
+      "Burning sensation",
+      "Difficulty swallowing"
+    ],
+    "causes": [
+      "Overgrowth of Candida yeast"
+    ],
+    "risk_factors": [
+      "Weakened immune system",
+      "Diabetes",
+      "Recent antibiotic use",
+      "Inhaled corticosteroid use"
+    ],
+    "diagnosis": [
+      "Oral examination",
+      "Laboratory testing when necessary"
+    ],
+    "treatments": [
+      "Antifungal treatment",
+      "Treatment of underlying risk factors"
+    ],
+    "medications": [
+      "Antifungal medications such as nystatin may be prescribed"
+    ],
+    "warnings": [
+      "Persistent oral thrush should be medically evaluated",
+      "Repeated infections may require investigation of underlying conditions"
+    ]
+  },
+  {
+    "disease": "Mouth Ulcers",
+    "category": "Oral Disease",
+    "symptoms": [
+      "Painful sores",
+      "Round or oval ulcers",
+      "Difficulty eating",
+      "Burning sensation"
+    ],
+    "causes": [
+      "Minor injury",
+      "Stress",
+      "Certain nutritional deficiencies",
+      "Underlying medical conditions"
+    ],
+    "risk_factors": [
+      "Mouth injuries",
+      "Stress",
+      "Nutritional deficiencies",
+      "Certain medications"
+    ],
+    "diagnosis": [
+      "Oral examination",
+      "Medical history"
+    ],
+    "treatments": [
+      "Pain relief",
+      "Avoiding irritating foods",
+      "Treatment of underlying cause"
+    ],
+    "medications": [
+      "Topical treatments may be recommended by healthcare professionals"
+    ],
+    "warnings": [
+      "Ulcers lasting more than a few weeks should be evaluated",
+      "Frequent or severe ulcers require medical assessment"
+    ]
+  },
+  {
+    "disease": "Oral Herpes",
+    "category": "Infectious Oral Disease",
+    "symptoms": [
+      "Painful blisters",
+      "Mouth sores",
+      "Tingling or burning",
+      "Fever in some cases"
+    ],
+    "causes": [
+      "Herpes simplex virus infection"
+    ],
+    "risk_factors": [
+      "Contact with infected saliva or lesions",
+      "Close physical contact",
+      "Weakened immune system"
+    ],
+    "diagnosis": [
+      "Clinical examination",
+      "Laboratory testing when necessary"
+    ],
+    "treatments": [
+      "Supportive care",
+      "Antiviral treatment when clinically appropriate"
+    ],
+    "medications": [
+      "Antiviral medications such as acyclovir may be prescribed"
+    ],
+    "warnings": [
+      "Avoid direct contact with active lesions",
+      "Severe or recurrent infections should be medically evaluated"
+    ]
+  },
+  {
+    "disease": "Oral Cancer",
+    "category": "Oral Disease",
+    "symptoms": [
+      "Persistent mouth ulcer",
+      "Unexplained mouth pain",
+      "Lump or thickening",
+      "Difficulty swallowing",
+      "Unexplained bleeding"
+    ],
+    "causes": [
+      "Multiple genetic and environmental factors"
+    ],
+    "risk_factors": [
+      "Tobacco use",
+      "Alcohol use",
+      "Areca nut use",
+      "Certain HPV infections"
+    ],
+    "diagnosis": [
+      "Oral examination",
+      "Biopsy",
+      "Imaging when necessary"
+    ],
+    "treatments": [
+      "Surgery",
+      "Radiotherapy",
+      "Chemotherapy",
+      "Other cancer treatments depending on the case"
+    ],
+    "medications": [
+      "Cancer medications depend on cancer type and stage"
+    ],
+    "warnings": [
+      "A persistent mouth lesion requires professional evaluation",
+      "Treatment should be managed by an oncology team"
+    ]
+  },
+  {
+    "disease": "Halitosis",
+    "category": "Oral Disease",
+    "symptoms": [
+      "Persistent bad breath",
+      "Unpleasant taste",
+      "Dry mouth"
+    ],
+    "causes": [
+      "Poor oral hygiene",
+      "Gum disease",
+      "Tongue bacteria",
+      "Dry mouth",
+      "Certain medical conditions"
+    ],
+    "risk_factors": [
+      "Poor oral hygiene",
+      "Smoking",
+      "Dry mouth",
+      "Gum disease"
+    ],
+    "diagnosis": [
+      "Dental examination",
+      "Medical history",
+      "Oral examination"
+    ],
+    "treatments": [
+      "Improved oral hygiene",
+      "Treatment of gum disease",
+      "Treatment of underlying cause"
+    ],
+    "medications": [
+      "Medication depends on the underlying cause"
+    ],
+    "warnings": [
+      "Persistent bad breath may indicate an underlying oral or medical problem"
+    ]
+  },
+  {
+    "disease": "Oral Lichen Planus",
+    "category": "Oral Disease",
+    "symptoms": [
+      "White patches",
+      "Red patches",
+      "Burning sensation",
+      "Mouth soreness"
+    ],
+    "causes": [
+      "Immune-system-related inflammatory reaction"
+    ],
+    "risk_factors": [
+      "Immune-related conditions",
+      "Certain medications",
+      "Stress may worsen symptoms"
+    ],
+    "diagnosis": [
+      "Oral examination",
+      "Biopsy when necessary"
+    ],
+    "treatments": [
+      "Symptom management",
+      "Avoidance of irritating substances",
+      "Medical treatment when necessary"
+    ],
+    "medications": [
+      "Topical corticosteroids may be prescribed"
+    ],
+    "warnings": [
+      "Persistent oral lesions should be evaluated by a healthcare professional",
+      "Regular monitoring may be recommended"
+    ]
+  },
+  {
+    "disease": "Temporomandibular Joint Disorder",
+    "category": "Oral and Jaw Disorder",
+    "symptoms": [
+      "Jaw pain",
+      "Jaw clicking",
+      "Difficulty opening the mouth",
+      "Headache",
+      "Facial pain"
+    ],
+    "causes": [
+      "Jaw joint problems",
+      "Muscle tension",
+      "Jaw injury",
+      "Teeth grinding"
+    ],
+    "risk_factors": [
+      "Bruxism",
+      "Stress",
+      "Jaw injury",
+      "Certain dental conditions"
+    ],
+    "diagnosis": [
+      "Physical examination",
+      "Dental examination",
+      "Imaging when necessary"
+    ],
+    "treatments": [
+      "Resting the jaw",
+      "Physical therapy",
+      "Stress management",
+      "Dental or specialist treatment when necessary"
+    ],
+    "medications": [
+      "Pain-relief medication may be recommended by a clinician"
+    ],
+    "warnings": [
+      "Severe or persistent jaw pain requires professional evaluation",
+      "Do not assume every jaw click represents serious disease"
+    ]
+  }
+,
+  {
+
+  
+    "disease": "Chronic Kidney Disease",
+    "category": "Kidney",
+    "symptoms": [
+      "Fatigue",
+      "Swelling in the legs or feet",
+      "Changes in urination",
+      "Nausea",
+      "Loss of appetite"
+    ],
+    "causes": [
+      "Diabetes",
+      "High blood pressure",
+      "Glomerular diseases",
+      "Polycystic kidney disease",
+      "Repeated kidney injury"
+    ],
+    "risk_factors": [
+      "Diabetes",
+      "High blood pressure",
+      "Heart disease",
+      "Family history of kidney disease",
+      "Obesity"
+    ],
+    "diagnosis": [
+      "Blood tests for kidney function",
+      "Urine tests",
+      "Estimated glomerular filtration rate",
+      "Kidney imaging when necessary"
+    ],
+    "treatments": [
+      "Control of blood pressure",
+      "Control of diabetes",
+      "Dietary management",
+      "Treatment of the underlying cause",
+      "Dialysis or kidney transplant in advanced disease"
+    ],
+    "medications": [
+      "Blood-pressure medicines",
+      "Other medicines depending on the cause and stage"
+    ],
+    "warnings": [
+      "Kidney disease may progress without obvious symptoms",
+      "Medication doses may need adjustment in kidney disease",
+      "NSAIDs can be harmful to some people with kidney disease"
+    ]
+  },
+  {
+    "disease": "Acute Kidney Injury",
+    "category": "Kidney",
+    "symptoms": [
+      "Reduced urine output",
+      "Swelling",
+      "Fatigue",
+      "Nausea",
+      "Confusion"
+    ],
+    "causes": [
+      "Severe dehydration",
+      "Severe infection",
+      "Low blood pressure",
+      "Certain medications",
+      "Kidney obstruction"
+    ],
+    "risk_factors": [
+      "Severe illness",
+      "Dehydration",
+      "Older age",
+      "Existing kidney disease",
+      "Certain medications"
+    ],
+    "diagnosis": [
+      "Blood tests",
+      "Urine tests",
+      "Kidney function measurements",
+      "Ultrasound or other imaging when necessary"
+    ],
+    "treatments": [
+      "Treat the underlying cause",
+      "Restore appropriate fluid balance",
+      "Adjust medications",
+      "Dialysis in severe cases"
+    ],
+    "medications": [
+      "Medication depends on the underlying cause"
+    ],
+    "warnings": [
+      "Acute kidney injury can be a medical emergency",
+      "Rapidly decreasing urine output requires medical evaluation"
+    ]
+  },
+  {
+    "disease": "Kidney Stones",
+    "category": "Kidney",
+    "symptoms": [
+      "Severe pain in the side or back",
+      "Pain radiating to the lower abdomen",
+      "Blood in urine",
+      "Painful urination",
+      "Nausea or vomiting"
+    ],
+    "causes": [
+      "Mineral crystal formation in urine",
+      "Low fluid intake",
+      "High levels of certain minerals in urine"
+    ],
+    "risk_factors": [
+      "Family history",
+      "Previous kidney stones",
+      "Low fluid intake",
+      "Certain dietary patterns",
+      "Some medical conditions"
+    ],
+    "diagnosis": [
+      "Urine tests",
+      "Blood tests",
+      "Ultrasound",
+      "CT scan when appropriate"
+    ],
+    "treatments": [
+      "Adequate fluid intake when medically appropriate",
+      "Pain management",
+      "Medication to help stone passage",
+      "Stone removal procedures for larger or obstructing stones"
+    ],
+    "medications": [
+      "Pain-relief medicines",
+      "Other medicines may be prescribed to assist stone passage"
+    ],
+    "warnings": [
+      "Fever with a suspected obstructing stone may indicate a serious infection",
+      "Severe pain or inability to urinate requires medical evaluation"
+    ]
+  },
+  {
+    "disease": "Polycystic Kidney Disease",
+    "category": "Kidney",
+    "symptoms": [
+      "High blood pressure",
+      "Back or side pain",
+      "Blood in urine",
+      "Frequent urinary tract infections",
+      "Kidney function decline"
+    ],
+    "causes": [
+      "Inherited genetic mutations"
+    ],
+    "risk_factors": [
+      "Family history",
+      "Inherited genetic mutation"
+    ],
+    "diagnosis": [
+      "Ultrasound",
+      "CT or MRI",
+      "Family history assessment",
+      "Genetic testing in selected cases"
+    ],
+    "treatments": [
+      "Blood-pressure control",
+      "Monitoring kidney function",
+      "Management of complications",
+      "Dialysis or transplantation in advanced kidney failure"
+    ],
+    "medications": [
+      "Blood-pressure medications",
+      "Other medicines depending on complications"
+    ],
+    "warnings": [
+      "The disease can progressively affect kidney function",
+      "Regular medical monitoring is important"
+    ]
+  },
+  {
+    "disease": "Glomerulonephritis",
+    "category": "Kidney",
+    "symptoms": [
+      "Blood in urine",
+      "Foamy urine",
+      "Swelling",
+      "High blood pressure",
+      "Reduced urine output"
+    ],
+    "causes": [
+      "Immune-system disorders",
+      "Infections",
+      "Autoimmune diseases",
+      "Certain systemic diseases"
+    ],
+    "risk_factors": [
+      "Autoimmune disease",
+      "Certain infections",
+      "Family history of kidney disease"
+    ],
+    "diagnosis": [
+      "Blood tests",
+      "Urine tests",
+      "Kidney imaging",
+      "Kidney biopsy when necessary"
+    ],
+    "treatments": [
+      "Treatment of the underlying cause",
+      "Blood-pressure control",
+      "Management of fluid retention",
+      "Immunosuppressive treatment in selected cases"
+    ],
+    "medications": [
+      "Blood-pressure medicines",
+      "Immunosuppressive medicines in selected cases"
+    ],
+    "warnings": [
+      "Untreated disease can lead to chronic kidney damage",
+      "Blood in urine or significant swelling should be medically evaluated"
+    ]
+  },
+
+  {
+    "disease": "Acute Pancreatitis",
+    "category": "Pancreas",
+    "symptoms": [
+      "Severe upper abdominal pain",
+      "Pain radiating to the back",
+      "Nausea",
+      "Vomiting",
+      "Fever"
+    ],
+    "causes": [
+      "Gallstones",
+      "Heavy alcohol use",
+      "Certain medications",
+      "High triglyceride levels",
+      "Other pancreatic conditions"
+    ],
+    "risk_factors": [
+      "Gallstones",
+      "Heavy alcohol use",
+      "High triglycerides",
+      "Previous pancreatitis"
+    ],
+    "diagnosis": [
+      "Blood tests",
+      "Abdominal imaging",
+      "Clinical examination"
+    ],
+    "treatments": [
+      "Hospital monitoring when necessary",
+      "Fluid management",
+      "Pain management",
+      "Treatment of the underlying cause"
+    ],
+    "medications": [
+      "Pain-relief medicines",
+      "Other medicines depending on the cause"
+    ],
+    "warnings": [
+      "Severe abdominal pain with vomiting requires medical evaluation",
+      "Severe pancreatitis can cause serious complications"
+    ]
+  },
+  {
+    "disease": "Chronic Pancreatitis",
+    "category": "Pancreas",
+    "symptoms": [
+      "Persistent or recurrent abdominal pain",
+      "Weight loss",
+      "Diarrhea",
+      "Nausea",
+      "Digestive problems"
+    ],
+    "causes": [
+      "Long-term alcohol exposure",
+      "Genetic factors",
+      "Repeated episodes of acute pancreatitis",
+      "Other pancreatic disorders"
+    ],
+    "risk_factors": [
+      "Heavy alcohol use",
+      "Smoking",
+      "Family history",
+      "Previous acute pancreatitis"
+    ],
+    "diagnosis": [
+      "Blood tests",
+      "CT scan",
+      "MRI",
+      "Endoscopic ultrasound",
+      "Pancreatic function tests"
+    ],
+    "treatments": [
+      "Pain management",
+      "Pancreatic enzyme replacement",
+      "Nutritional support",
+      "Treatment of complications",
+      "Smoking and alcohol cessation"
+    ],
+    "medications": [
+      "Pancreatic enzyme replacement therapy",
+      "Pain medicines when appropriate"
+    ],
+    "warnings": [
+      "Chronic pancreatitis can cause permanent pancreatic damage",
+      "It can lead to exocrine pancreatic insufficiency and diabetes"
+    ]
+  },
+  {
+    "disease": "Pancreatic Cancer",
+    "category": "Pancreas",
+    "symptoms": [
+      "Abdominal pain",
+      "Back pain",
+      "Unexplained weight loss",
+      "Jaundice",
+      "Loss of appetite"
+    ],
+    "causes": [
+      "Complex combination of genetic and environmental factors"
+    ],
+    "risk_factors": [
+      "Smoking",
+      "Older age",
+      "Chronic pancreatitis",
+      "Family history",
+      "Certain inherited genetic conditions"
+    ],
+    "diagnosis": [
+      "CT scan",
+      "MRI",
+      "Endoscopic ultrasound",
+      "Biopsy when necessary",
+      "Blood tests"
+    ],
+    "treatments": [
+      "Surgery when possible",
+      "Chemotherapy",
+      "Radiation therapy in selected cases",
+      "Targeted or other systemic treatments depending on tumor characteristics"
+    ],
+    "medications": [
+      "Cancer medications depend on the type and stage of cancer",
+      "Pain-relief medicines may be used for symptom control"
+    ],
+    "warnings": [
+      "Persistent unexplained weight loss or jaundice requires medical evaluation",
+      "Treatment should be managed by an oncology team"
+    ]
+  },
+  {
+    "disease": "Pancreatic Cysts",
+    "category": "Pancreas",
+    "symptoms": [
+      "Often no symptoms",
+      "Abdominal discomfort",
+      "Back pain",
+      "Nausea",
+      "Digestive symptoms"
+    ],
+    "causes": [
+      "Pancreatic inflammation",
+      "Genetic conditions",
+      "Certain pancreatic growths"
+    ],
+    "risk_factors": [
+      "Previous pancreatitis",
+      "Family history of pancreatic disease",
+      "Certain genetic conditions"
+    ],
+    "diagnosis": [
+      "CT scan",
+      "MRI",
+      "Endoscopic ultrasound",
+      "Cyst fluid analysis when necessary"
+    ],
+    "treatments": [
+      "Monitoring for low-risk cysts",
+      "Endoscopic procedures in selected cases",
+      "Surgery for selected high-risk cysts"
+    ],
+    "medications": [
+      "No specific medication treats all pancreatic cysts"
+    ],
+    "warnings": [
+      "Some pancreatic cysts can have malignant potential",
+      "Follow-up should be determined by a specialist"
+    ]
+  },
+  {
+    "disease": "Exocrine Pancreatic Insufficiency",
+    "category": "Pancreas",
+    "symptoms": [
+      "Bloating",
+      "Abdominal discomfort",
+      "Diarrhea",
+      "Greasy or foul-smelling stools",
+      "Weight loss"
+    ],
+    "causes": [
+      "Chronic pancreatitis",
+      "Acute pancreatitis",
+      "Cystic fibrosis",
+      "Pancreatic cancer",
+      "Pancreatic surgery"
+    ],
+    "risk_factors": [
+      "Chronic pancreatitis",
+      "Cystic fibrosis",
+      "Pancreatic cancer",
+      "Pancreatic surgery"
+    ],
+    "diagnosis": [
+      "Medical history",
+      "Physical examination",
+      "Stool elastase test",
+      "Blood tests",
+      "Pancreatic function testing"
+    ],
+    "treatments": [
+      "Pancreatic enzyme replacement therapy",
+      "Nutritional management",
+      "Treatment of the underlying disease",
+      "Vitamin supplementation when needed"
+    ],
+    "medications": [
+      "Pancreatic enzyme replacement therapy"
+    ],
+    "warnings": [
+      "Untreated EPI can cause malnutrition",
+      "Fat-soluble vitamin deficiencies can occur",
+      "Treatment should be supervised by a healthcare professional"
+    ]
+  },
+
+  {
+    "disease": "Gallstones",
+    "category": "Gallbladder",
+    "symptoms": [
+      "Upper right abdominal pain",
+      "Pain after eating",
+      "Nausea",
+      "Vomiting",
+      "Indigestion"
+    ],
+    "causes": [
+      "Imbalance in substances that make up bile",
+      "Excess cholesterol in bile",
+      "Incomplete gallbladder emptying"
+    ],
+    "risk_factors": [
+      "Obesity",
+      "Rapid weight loss",
+      "Female sex",
+      "Older age",
+      "Family history"
+    ],
+    "diagnosis": [
+      "Abdominal ultrasound",
+      "Blood tests",
+      "Other imaging when necessary"
+    ],
+    "treatments": [
+      "Observation for asymptomatic stones",
+      "Pain management",
+      "Gallbladder removal when clinically indicated"
+    ],
+    "medications": [
+      "Pain-relief medicines",
+      "Certain medicines may dissolve selected cholesterol stones"
+    ],
+    "warnings": [
+      "Severe abdominal pain, fever, or jaundice may indicate a complication",
+      "Symptomatic gallstones require medical evaluation"
+    ]
+  },
+  {
+    "disease": "Cholecystitis",
+    "category": "Gallbladder",
+    "symptoms": [
+      "Severe upper right abdominal pain",
+      "Fever",
+      "Nausea",
+      "Vomiting",
+      "Abdominal tenderness"
+    ],
+    "causes": [
+      "Usually blockage of the gallbladder outlet by a gallstone",
+      "Less commonly other gallbladder problems"
+    ],
+    "risk_factors": [
+      "Gallstones",
+      "Older age",
+      "Certain serious illnesses",
+      "Rapid weight loss"
+    ],
+    "diagnosis": [
+      "Physical examination",
+      "Blood tests",
+      "Abdominal ultrasound",
+      "Other imaging when needed"
+    ],
+    "treatments": [
+      "Medical monitoring",
+      "Pain management",
+      "Treatment of infection when present",
+      "Gallbladder removal when indicated"
+    ],
+    "medications": [
+      "Pain-relief medicines",
+      "Antibiotics when infection is suspected"
+    ],
+    "warnings": [
+      "Acute cholecystitis can require urgent medical treatment",
+      "Severe pain with fever or jaundice should not be ignored"
+    ]
+  },
+  {
+    "disease": "Cholangitis",
+    "category": "Gallbladder and Bile Duct",
+    "symptoms": [
+      "Fever",
+      "Upper abdominal pain",
+      "Jaundice",
+      "Chills",
+      "Nausea"
+    ],
+    "causes": [
+      "Bacterial infection associated with bile duct obstruction",
+      "Gallstones",
+      "Bile duct narrowing or blockage"
+    ],
+    "risk_factors": [
+      "Gallstones",
+      "Previous bile duct procedures",
+      "Bile duct abnormalities",
+      "Certain cancers"
+    ],
+    "diagnosis": [
+      "Blood tests",
+      "Ultrasound",
+      "CT or MRI",
+      "Bile duct imaging"
+    ],
+    "treatments": [
+      "Urgent medical treatment",
+      "Antibiotics",
+      "Relief of bile duct obstruction",
+      "Endoscopic procedures when necessary"
+    ],
+    "medications": [
+      "Antibiotics",
+      "Other medications based on the underlying cause"
+    ],
+    "warnings": [
+      "Cholangitis can become life-threatening",
+      "Fever with jaundice and abdominal pain requires urgent medical evaluation"
+    ]
+  },
+  {
+    "disease": "Gallbladder Cancer",
+    "category": "Gallbladder",
+    "symptoms": [
+      "Abdominal pain",
+      "Jaundice",
+      "Unexplained weight loss",
+      "Nausea",
+      "Abdominal mass in advanced cases"
+    ],
+    "causes": [
+      "Complex combination of genetic and environmental factors"
+    ],
+    "risk_factors": [
+      "Older age",
+      "Long-standing gallstones",
+      "Chronic gallbladder inflammation",
+      "Certain gallbladder abnormalities"
+    ],
+    "diagnosis": [
+      "Ultrasound",
+      "CT scan",
+      "MRI",
+      "Biopsy or surgical pathology when appropriate"
+    ],
+    "treatments": [
+      "Surgery when possible",
+      "Chemotherapy",
+      "Radiation therapy in selected cases",
+      "Other systemic treatments depending on the cancer"
+    ],
+    "medications": [
+      "Cancer medications depend on cancer type and stage",
+      "Pain-relief medicines may be used for symptom control"
+    ],
+    "warnings": [
+      "Persistent jaundice or unexplained weight loss requires medical evaluation",
+      "Treatment should be managed by an oncology team"
+    ]
+  },
+  {
+    "disease": "Biliary Dyskinesia",
+    "category": "Gallbladder",
+    "symptoms": [
+      "Upper abdominal pain",
+      "Pain after eating",
+      "Nausea",
+      "Bloating",
+      "Indigestion"
+    ],
+    "causes": [
+      "Abnormal gallbladder contraction or bile flow",
+      "Functional disorder of the biliary system"
+    ],
+    "risk_factors": [
+      "Functional gastrointestinal disorders",
+      "Certain gallbladder motility problems"
+    ],
+    "diagnosis": [
+      "Clinical assessment",
+      "Ultrasound to exclude gallstones",
+      "Gallbladder function testing"
+    ],
+    "treatments": [
+      "Dietary management",
+      "Treatment of associated conditions",
+      "Gallbladder surgery in selected patients"
+    ],
+    "medications": [
+      "Symptom-relief medicines may be used",
+      "Medication depends on the individual case"
+    ],
+    "warnings": [
+      "Other causes of abdominal pain should be excluded before diagnosis",
+      "Persistent or severe abdominal pain requires medical evaluation"
+    ]
+  }
+]
+}
