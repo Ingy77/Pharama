@@ -7,7 +7,7 @@ import streamlit as st
 from google import genai
 from google.genai import types
 
-GEMINI_API_KEY = "AQ.Ab8RN6Ljo89_S2sbrT5Gdl0auz_mDyXM4GamR3LbBjsjK6HzAg"
+GEMINI_API_KEY = "''''''''"
 # --------------------------------------------------
 # 1. Configuration
 # --------------------------------------------------
